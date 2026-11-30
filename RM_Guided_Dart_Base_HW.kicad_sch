@@ -4807,8 +4807,8 @@
 		)
 	)
 	(rectangle
-		(start 300.355 31.75)
-		(end 354.33 72.39)
+		(start 302.26 31.75)
+		(end 354.33 76.2)
 		(stroke
 			(width 0)
 			(type default)
@@ -4907,6 +4907,16 @@
 			)
 		)
 		(uuid "61aa0968-3257-4d36-a879-eaed662ad701")
+	)
+	(text "PWM14和PWM15的电源域是1.8V，需要电平转换"
+		(exclude_from_sim no)
+		(at 327.66 73.66 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "73434716-c197-4390-af00-a97a13e733ef")
 	)
 	(text "错误："
 		(exclude_from_sim no)
