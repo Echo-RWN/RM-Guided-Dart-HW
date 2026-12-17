@@ -965,172 +965,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "RM_Guided_Dart_Base_HW:D_Zener"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "D"
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "D_Zener"
-				(at 0 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Zener diode"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "diode"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "D_Zener_0_1"
-				(polyline
-					(pts
-						(xy -1.27 -1.27) (xy -1.27 1.27) (xy -0.762 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 0) (xy -1.27 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "D_Zener_1_1"
-				(pin passive line
-					(at -3.81 0 0)
-					(length 2.54)
-					(name "K"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 3.81 0 180)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "RM_Guided_Dart_Base_HW:L"
 			(pin_numbers
 				(hide yes)
@@ -4066,12 +3900,6 @@
 		(uuid "3e27ffea-a1e9-4f8d-84a4-0dd2c0d9f38b")
 	)
 	(junction
-		(at 297.18 135.89)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3e6acced-8946-496c-a350-e5464866d703")
-	)
-	(junction
 		(at 252.73 121.92)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4126,12 +3954,6 @@
 		(uuid "63ed0bb1-ba1c-4ae0-b677-5d8303e40a2e")
 	)
 	(junction
-		(at 273.05 148.59)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "64da585f-37da-4df1-b6a2-de354a2bc075")
-	)
-	(junction
 		(at 273.05 135.89)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4160,12 +3982,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6f590590-cf67-454b-ae39-a073f9390633")
-	)
-	(junction
-		(at 289.56 135.89)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "81aa33f8-9ad3-4aa7-b3fe-1faaa8b44d1b")
 	)
 	(junction
 		(at 199.39 121.92)
@@ -4244,12 +4060,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a2b6fc67-d57d-42fb-8b55-11268bcffc50")
-	)
-	(junction
-		(at 280.67 121.92)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "acbaf4f9-4a83-430d-b20e-dc76987d06db")
 	)
 	(junction
 		(at 228.6 133.35)
@@ -4348,12 +4158,6 @@
 		(uuid "cfa780ce-6f4f-4fc0-978f-c8aa5e47bd88")
 	)
 	(junction
-		(at 280.67 148.59)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d23372c1-5487-4571-83c2-3b560deb9932")
-	)
-	(junction
 		(at 228.6 148.59)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4370,12 +4174,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d7e0ca94-03b7-4209-b808-80b6612e1cce")
-	)
-	(junction
-		(at 289.56 148.59)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "da1c7693-63b9-4586-a504-ca52fcdd7ef7")
 	)
 	(junction
 		(at 104.14 106.68)
@@ -4418,12 +4216,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f34ad85c-ce83-4f3c-af8b-9fa34b25f6d0")
-	)
-	(junction
-		(at 280.67 135.89)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "fab11a1f-b864-44a9-9226-75c991ed91f1")
 	)
 	(junction
 		(at 267.97 121.92)
@@ -4683,16 +4475,6 @@
 	)
 	(wire
 		(pts
-			(xy 297.18 148.59) (xy 289.56 148.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1c96ea30-b34b-4529-9b71-0641c12e32ac")
-	)
-	(wire
-		(pts
 			(xy 262.89 129.54) (xy 267.97 129.54)
 		)
 		(stroke
@@ -4713,16 +4495,6 @@
 	)
 	(wire
 		(pts
-			(xy 285.75 121.92) (xy 280.67 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1ead7c40-a40c-4250-a88c-d8c5a5f06dfe")
-	)
-	(wire
-		(pts
 			(xy 63.5 93.98) (xy 63.5 96.52)
 		)
 		(stroke
@@ -4730,16 +4502,6 @@
 			(type default)
 		)
 		(uuid "20e0651c-ca93-4f3c-9dd4-b11cf387605d")
-	)
-	(wire
-		(pts
-			(xy 280.67 148.59) (xy 289.56 148.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2154111b-ea49-439f-8362-887881b90bb1")
 	)
 	(wire
 		(pts
@@ -4823,16 +4585,6 @@
 	)
 	(wire
 		(pts
-			(xy 280.67 135.89) (xy 289.56 135.89)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "301fd5b1-a867-4f79-b22b-e4976b272467")
-	)
-	(wire
-		(pts
 			(xy 140.97 116.84) (xy 143.51 116.84)
 		)
 		(stroke
@@ -4860,16 +4612,6 @@
 			(type default)
 		)
 		(uuid "33223197-4728-454e-9c36-284069817ddf")
-	)
-	(wire
-		(pts
-			(xy 280.67 133.35) (xy 280.67 135.89)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "33918bc9-a314-4bdc-a562-72c4e6eacce2")
 	)
 	(wire
 		(pts
@@ -5003,16 +4745,6 @@
 	)
 	(wire
 		(pts
-			(xy 297.18 146.05) (xy 297.18 148.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "48099a19-0e9b-4545-8442-4354a0dff84a")
-	)
-	(wire
-		(pts
 			(xy 88.9 101.6) (xy 88.9 93.98)
 		)
 		(stroke
@@ -5090,16 +4822,6 @@
 			(type default)
 		)
 		(uuid "582432d1-d396-41ab-9f99-34ed6243c339")
-	)
-	(wire
-		(pts
-			(xy 280.67 135.89) (xy 280.67 138.43)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5cae8793-efa3-4d8a-962b-eb98b332a8db")
 	)
 	(wire
 		(pts
@@ -5373,16 +5095,6 @@
 	)
 	(wire
 		(pts
-			(xy 280.67 148.59) (xy 273.05 148.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "95ad7e8d-3339-42c4-92b8-24ad299a8638")
-	)
-	(wire
-		(pts
 			(xy 31.75 132.08) (xy 35.56 132.08)
 		)
 		(stroke
@@ -5523,26 +5235,6 @@
 	)
 	(wire
 		(pts
-			(xy 300.99 135.89) (xy 297.18 135.89)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "addf58b9-6b43-4681-87ab-eb56f40ce5a4")
-	)
-	(wire
-		(pts
-			(xy 80.01 135.89) (xy 80.01 134.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "aee8bd7b-658d-445a-a6f4-872a2a2682d6")
-	)
-	(wire
-		(pts
 			(xy 181.61 148.59) (xy 195.58 148.59)
 		)
 		(stroke
@@ -5643,16 +5335,6 @@
 	)
 	(wire
 		(pts
-			(xy 297.18 138.43) (xy 297.18 135.89)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bf0cbc25-dc14-4cbf-b2f6-e4d2560155a3")
-	)
-	(wire
-		(pts
 			(xy 140.97 111.76) (xy 140.97 116.84)
 		)
 		(stroke
@@ -5700,16 +5382,6 @@
 			(type default)
 		)
 		(uuid "c6556b08-671e-4419-9b8b-ba9b1963ef09")
-	)
-	(wire
-		(pts
-			(xy 289.56 146.05) (xy 289.56 148.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c6659610-c4ea-49fd-8a73-b1403714619b")
 	)
 	(wire
 		(pts
@@ -5783,16 +5455,6 @@
 	)
 	(wire
 		(pts
-			(xy 289.56 135.89) (xy 297.18 135.89)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d7477df6-2f0b-4b76-b258-bf4d424cd684")
-	)
-	(wire
-		(pts
 			(xy 180.34 49.53) (xy 191.77 49.53)
 		)
 		(stroke
@@ -5860,16 +5522,6 @@
 			(type default)
 		)
 		(uuid "dec21b35-1105-400b-b525-efdf8abb319c")
-	)
-	(wire
-		(pts
-			(xy 289.56 135.89) (xy 289.56 138.43)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "def426ca-0d3a-423b-9143-1c4b43caf603")
 	)
 	(wire
 		(pts
@@ -5943,7 +5595,7 @@
 	)
 	(wire
 		(pts
-			(xy 280.67 121.92) (xy 273.05 121.92)
+			(xy 273.05 121.92) (xy 278.13 121.92)
 		)
 		(stroke
 			(width 0)
@@ -6030,26 +5682,6 @@
 			(type default)
 		)
 		(uuid "efb6567c-e8f1-4c33-914e-d9830f646743")
-	)
-	(wire
-		(pts
-			(xy 280.67 125.73) (xy 280.67 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f0a5392e-6cdc-498c-864e-eedd0d8058ef")
-	)
-	(wire
-		(pts
-			(xy 280.67 146.05) (xy 280.67 148.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f17859a9-f935-40c8-9b05-a453dddecd3a")
 	)
 	(wire
 		(pts
@@ -10119,14 +9751,14 @@
 		)
 	)
 	(label "Battery_Power"
-		(at 80.01 135.89 180)
+		(at 96.52 129.54 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right bottom)
 		)
-		(uuid "29c579dd-6d60-4632-b0f8-265e6eeed335")
+		(uuid "3afe4796-4432-4185-90b1-e007944a4fa3")
 	)
 	(label "Battery_Power"
 		(at 219.71 49.53 0)
@@ -10149,7 +9781,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "071cde3e-7919-4df6-8149-0be6ef1c535d")
-		(property "Reference" "#PWR068"
+		(property "Reference" "#PWR066"
 			(at 123.19 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -10209,7 +9841,7 @@
 		(instances
 			(project "RM_Guided_Dart_Base_HW"
 				(path "/6ed09268-0e95-41b2-b676-0d7bbc40f5ee/9f8fbbad-a549-4b7c-8f2a-58948dad2545"
-					(reference "#PWR068")
+					(reference "#PWR066")
 					(unit 1)
 				)
 			)
@@ -10217,7 +9849,7 @@
 	)
 	(symbol
 		(lib_id "power:+8V")
-		(at 285.75 121.92 270)
+		(at 278.13 121.92 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10226,8 +9858,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0945a7cf-70b3-41dd-b363-b07b0aae6325")
-		(property "Reference" "#PWR085"
-			(at 281.94 121.92 0)
+		(property "Reference" "#PWR083"
+			(at 274.32 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10238,7 +9870,7 @@
 			)
 		)
 		(property "Value" "+7V2"
-			(at 291.084 121.92 90)
+			(at 283.464 121.92 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10248,7 +9880,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 285.75 121.92 0)
+			(at 278.13 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10259,7 +9891,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 285.75 121.92 0)
+			(at 278.13 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10270,7 +9902,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+8V\""
-			(at 285.75 121.92 0)
+			(at 278.13 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10286,84 +9918,7 @@
 		(instances
 			(project "RM_Guided_Dart_Base_HW"
 				(path "/6ed09268-0e95-41b2-b676-0d7bbc40f5ee/9f8fbbad-a549-4b7c-8f2a-58948dad2545"
-					(reference "#PWR085")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 80.01 132.08 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "096f5f18-2b71-43c0-97fb-ae7ece5b381d")
-		(property "Reference" "#PWR066"
-			(at 73.66 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 74.93 132.08 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 80.01 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 80.01 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 80.01 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "84237c73-56ae-48b7-b39a-b0b787f45226")
-		)
-		(instances
-			(project "RM_Guided_Dart_Base_HW"
-				(path "/6ed09268-0e95-41b2-b676-0d7bbc40f5ee/9f8fbbad-a549-4b7c-8f2a-58948dad2545"
-					(reference "#PWR066")
+					(reference "#PWR083")
 					(unit 1)
 				)
 			)
@@ -10380,7 +9935,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0e9566aa-678c-443f-8b69-e7c2124d5ae3")
-		(property "Reference" "#PWR084"
+		(property "Reference" "#PWR082"
 			(at 260.35 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -10440,7 +9995,7 @@
 		(instances
 			(project "RM_Guided_Dart_Base_HW"
 				(path "/6ed09268-0e95-41b2-b676-0d7bbc40f5ee/9f8fbbad-a549-4b7c-8f2a-58948dad2545"
-					(reference "#PWR084")
+					(reference "#PWR082")
 					(unit 1)
 				)
 			)
@@ -10457,7 +10012,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0e9a70dd-091c-479a-be98-7b5423257013")
-		(property "Reference" "R29"
+		(property "Reference" "R28"
 			(at 233.934 136.144 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10519,7 +10074,7 @@
 		(instances
 			(project "RM_Guided_Dart_Base_HW"
 				(path "/6ed09268-0e95-41b2-b676-0d7bbc40f5ee/9f8fbbad-a549-4b7c-8f2a-58948dad2545"
-					(reference "R29")
+					(reference "R28")
 					(unit 1)
 				)
 			)
@@ -10606,83 +10161,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+8V")
-		(at 300.99 135.89 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "15e697bf-dcd3-4c4e-bfe0-1f925d31ffea")
-		(property "Reference" "#PWR086"
-			(at 297.18 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "V_IN"
-			(at 306.324 135.89 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 300.99 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 300.99 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+8V\""
-			(at 300.99 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "039e1f72-19c7-4fd6-ab46-47981ca143b6")
-		)
-		(instances
-			(project "RM_Guided_Dart_Base_HW"
-				(path "/6ed09268-0e95-41b2-b676-0d7bbc40f5ee/9f8fbbad-a549-4b7c-8f2a-58948dad2545"
-					(reference "#PWR086")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "RM_Guided_Dart_Base_HW:C")
 		(at 154.94 50.8 180)
 		(unit 1)
@@ -10693,7 +10171,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1bae7444-7974-4798-93ac-e942f3757d40")
-		(property "Reference" "C15"
+		(property "Reference" "C17"
 			(at 154.94 43.434 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10755,7 +10233,7 @@
 		(instances
 			(project "RM_Guided_Dart_Base_HW"
 				(path "/6ed09268-0e95-41b2-b676-0d7bbc40f5ee/9f8fbbad-a549-4b7c-8f2a-58948dad2545"
-					(reference "C15")
+					(reference "C17")
 					(unit 1)
 				)
 			)
@@ -10772,7 +10250,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1bd121e4-a46a-4f5c-8765-edc568552389")
-		(property "Reference" "#PWR083"
+		(property "Reference" "#PWR081"
 			(at 243.84 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -10832,7 +10310,7 @@
 		(instances
 			(project "RM_Guided_Dart_Base_HW"
 				(path "/6ed09268-0e95-41b2-b676-0d7bbc40f5ee/9f8fbbad-a549-4b7c-8f2a-58948dad2545"
-					(reference "#PWR083")
+					(reference "#PWR081")
 					(unit 1)
 				)
 			)
@@ -10849,7 +10327,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1c155a6a-d224-4ced-ac6e-8122b96efd27")
-		(property "Reference" "C19"
+		(property "Reference" "C21"
 			(at 186.436 69.088 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10911,7 +10389,7 @@
 		(instances
 			(project "RM_Guided_Dart_Base_HW"
 				(path "/6ed09268-0e95-41b2-b676-0d7bbc40f5ee/9f8fbbad-a549-4b7c-8f2a-58948dad2545"
-					(reference "C19")
+					(reference "C21")
 					(unit 1)
 				)
 			)
@@ -10929,7 +10407,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1fb88c9e-fee0-4fd5-bbd8-d89ec9276a38")
-		(property "Reference" "SW2"
+		(property "Reference" "SW1"
 			(at 135.89 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11003,7 +10481,7 @@
 		(instances
 			(project "RM_Guided_Dart_Base_HW"
 				(path "/6ed09268-0e95-41b2-b676-0d7bbc40f5ee/9f8fbbad-a549-4b7c-8f2a-58948dad2545"
-					(reference "SW2")
+					(reference "SW1")
 					(unit 1)
 				)
 			)
@@ -11203,7 +10681,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2a17445c-db1c-4120-a5e2-b523d3792388")
-		(property "Reference" "#PWR065"
+		(property "Reference" "#PWR063"
 			(at 31.75 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -11263,7 +10741,7 @@
 		(instances
 			(project "RM_Guided_Dart_Base_HW"
 				(path "/6ed09268-0e95-41b2-b676-0d7bbc40f5ee/9f8fbbad-a549-4b7c-8f2a-58948dad2545"
-					(reference "#PWR065")
+					(reference "#PWR063")
 					(unit 1)
 				)
 			)
@@ -11280,7 +10758,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2a283dab-86c5-4257-8e2a-ee70d2a70dd5")
-		(property "Reference" "#PWR075"
+		(property "Reference" "#PWR073"
 			(at 171.45 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -11340,7 +10818,7 @@
 		(instances
 			(project "RM_Guided_Dart_Base_HW"
 				(path "/6ed09268-0e95-41b2-b676-0d7bbc40f5ee/9f8fbbad-a549-4b7c-8f2a-58948dad2545"
-					(reference "#PWR075")
+					(reference "#PWR073")
 					(unit 1)
 				)
 			)
@@ -11357,7 +10835,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3203265b-fe3f-4b91-b46c-7b1872381f0d")
-		(property "Reference" "#PWR076"
+		(property "Reference" "#PWR074"
 			(at 180.34 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -11417,7 +10895,7 @@
 		(instances
 			(project "RM_Guided_Dart_Base_HW"
 				(path "/6ed09268-0e95-41b2-b676-0d7bbc40f5ee/9f8fbbad-a549-4b7c-8f2a-58948dad2545"
-					(reference "#PWR076")
+					(reference "#PWR074")
 					(unit 1)
 				)
 			)
@@ -11514,7 +10992,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3ee6957f-e961-45bf-a3eb-26d70204c09a")
-		(property "Reference" "R17"
+		(property "Reference" "R16"
 			(at 147.32 113.03 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11576,7 +11054,7 @@
 		(instances
 			(project "RM_Guided_Dart_Base_HW"
 				(path "/6ed09268-0e95-41b2-b676-0d7bbc40f5ee/9f8fbbad-a549-4b7c-8f2a-58948dad2545"
-					(reference "R17")
+					(reference "R16")
 					(unit 1)
 				)
 			)
@@ -11711,85 +11189,6 @@
 		)
 	)
 	(symbol
-		(lib_id "RM_Guided_Dart_Base_HW:R")
-		(at 280.67 129.54 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "47935ef6-bff4-4fe0-9ccb-611b0a6ee27f")
-		(property "Reference" "R33"
-			(at 283.972 128.778 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "20k"
-			(at 283.972 130.556 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "RM_Guided_Dart_Base_HW-Footprints:R_0402_1005Metric"
-			(at 282.448 129.54 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 280.67 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 280.67 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "552ee42f-a3e9-4d35-a745-2bdbd4a640c8")
-		)
-		(pin "2"
-			(uuid "a67240ba-5005-47e4-8322-aeaca13c8366")
-		)
-		(instances
-			(project "RM_Guided_Dart_Base_HW"
-				(path "/6ed09268-0e95-41b2-b676-0d7bbc40f5ee/9f8fbbad-a549-4b7c-8f2a-58948dad2545"
-					(reference "R33")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 198.12 83.82 90)
 		(unit 1)
@@ -11800,7 +11199,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "49d26b31-3f15-4541-8160-2429057d45c8")
-		(property "Reference" "#PWR080"
+		(property "Reference" "#PWR078"
 			(at 204.47 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -11860,7 +11259,7 @@
 		(instances
 			(project "RM_Guided_Dart_Base_HW"
 				(path "/6ed09268-0e95-41b2-b676-0d7bbc40f5ee/9f8fbbad-a549-4b7c-8f2a-58948dad2545"
-					(reference "#PWR080")
+					(reference "#PWR078")
 					(unit 1)
 				)
 			)
@@ -11877,7 +11276,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4af4ee58-ea3a-4618-9372-e204f31a3430")
-		(property "Reference" "#PWR070"
+		(property "Reference" "#PWR068"
 			(at 124.46 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -11937,7 +11336,7 @@
 		(instances
 			(project "RM_Guided_Dart_Base_HW"
 				(path "/6ed09268-0e95-41b2-b676-0d7bbc40f5ee/9f8fbbad-a549-4b7c-8f2a-58948dad2545"
-					(reference "#PWR070")
+					(reference "#PWR068")
 					(unit 1)
 				)
 			)
@@ -11954,7 +11353,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4b36bece-3557-460e-a89a-2d469679cf69")
-		(property "Reference" "C28"
+		(property "Reference" "C30"
 			(at 257.81 117.856 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12016,7 +11415,7 @@
 		(instances
 			(project "RM_Guided_Dart_Base_HW"
 				(path "/6ed09268-0e95-41b2-b676-0d7bbc40f5ee/9f8fbbad-a549-4b7c-8f2a-58948dad2545"
-					(reference "C28")
+					(reference "C30")
 					(unit 1)
 				)
 			)
@@ -12033,7 +11432,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4cb1cfcd-a793-41b4-afe8-85cc53b48e92")
-		(property "Reference" "C16"
+		(property "Reference" "C18"
 			(at 171.958 124.714 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12095,7 +11494,7 @@
 		(instances
 			(project "RM_Guided_Dart_Base_HW"
 				(path "/6ed09268-0e95-41b2-b676-0d7bbc40f5ee/9f8fbbad-a549-4b7c-8f2a-58948dad2545"
-					(reference "C16")
+					(reference "C18")
 					(unit 1)
 				)
 			)
@@ -12112,7 +11511,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "57eb25d2-b4fc-4390-8dd3-c3447a0ff8c4")
-		(property "Reference" "C13"
+		(property "Reference" "C15"
 			(at 147.32 43.434 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12174,7 +11573,7 @@
 		(instances
 			(project "RM_Guided_Dart_Base_HW"
 				(path "/6ed09268-0e95-41b2-b676-0d7bbc40f5ee/9f8fbbad-a549-4b7c-8f2a-58948dad2545"
-					(reference "C13")
+					(reference "C15")
 					(unit 1)
 				)
 			)
@@ -12191,7 +11590,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5d402f38-dc0b-4d25-9ee3-4fa40cd111fe")
-		(property "Reference" "R16"
+		(property "Reference" "R15"
 			(at 136.398 50.038 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12253,7 +11652,7 @@
 		(instances
 			(project "RM_Guided_Dart_Base_HW"
 				(path "/6ed09268-0e95-41b2-b676-0d7bbc40f5ee/9f8fbbad-a549-4b7c-8f2a-58948dad2545"
-					(reference "R16")
+					(reference "R15")
 					(unit 1)
 				)
 			)
@@ -12390,7 +11789,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6a418ea4-8186-465f-b172-68f39ff35d2e")
-		(property "Reference" "R18"
+		(property "Reference" "R17"
 			(at 156.972 110.744 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12452,7 +11851,7 @@
 		(instances
 			(project "RM_Guided_Dart_Base_HW"
 				(path "/6ed09268-0e95-41b2-b676-0d7bbc40f5ee/9f8fbbad-a549-4b7c-8f2a-58948dad2545"
-					(reference "R18")
+					(reference "R17")
 					(unit 1)
 				)
 			)
@@ -12469,7 +11868,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6ec1d873-9edb-4a53-a3a5-65a5cf7c076e")
-		(property "Reference" "R21"
+		(property "Reference" "R20"
 			(at 165.608 42.418 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12531,7 +11930,7 @@
 		(instances
 			(project "RM_Guided_Dart_Base_HW"
 				(path "/6ed09268-0e95-41b2-b676-0d7bbc40f5ee/9f8fbbad-a549-4b7c-8f2a-58948dad2545"
-					(reference "R21")
+					(reference "R20")
 					(unit 1)
 				)
 			)
@@ -12548,7 +11947,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6f63995c-dc23-4f12-bdea-8ab82b838e30")
-		(property "Reference" "C30"
+		(property "Reference" "C32"
 			(at 267.97 117.856 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12610,86 +12009,7 @@
 		(instances
 			(project "RM_Guided_Dart_Base_HW"
 				(path "/6ed09268-0e95-41b2-b676-0d7bbc40f5ee/9f8fbbad-a549-4b7c-8f2a-58948dad2545"
-					(reference "C30")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "RM_Guided_Dart_Base_HW:R")
-		(at 280.67 142.24 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "72589d8b-4bf5-4154-80ce-c50b96a02fa6")
-		(property "Reference" "R34"
-			(at 283.972 141.478 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10k"
-			(at 283.972 143.256 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "RM_Guided_Dart_Base_HW-Footprints:R_0402_1005Metric"
-			(at 282.448 142.24 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 280.67 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 280.67 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8de62088-a7b0-4840-a4df-5d6b06c4d020")
-		)
-		(pin "2"
-			(uuid "6fb13227-d65a-45f3-b4ed-3c08cf238324")
-		)
-		(instances
-			(project "RM_Guided_Dart_Base_HW"
-				(path "/6ed09268-0e95-41b2-b676-0d7bbc40f5ee/9f8fbbad-a549-4b7c-8f2a-58948dad2545"
-					(reference "R34")
+					(reference "C32")
 					(unit 1)
 				)
 			)
@@ -12706,7 +12026,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7412a811-94d9-4247-ad49-0270f2e3a410")
-		(property "Reference" "R23"
+		(property "Reference" "R22"
 			(at 189.357 114.173 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12768,7 +12088,7 @@
 		(instances
 			(project "RM_Guided_Dart_Base_HW"
 				(path "/6ed09268-0e95-41b2-b676-0d7bbc40f5ee/9f8fbbad-a549-4b7c-8f2a-58948dad2545"
-					(reference "R23")
+					(reference "R22")
 					(unit 1)
 				)
 			)
@@ -12785,7 +12105,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "77f75bcf-2d2d-4717-be48-e040d6e18b32")
-		(property "Reference" "#PWR072"
+		(property "Reference" "#PWR070"
 			(at 151.13 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -12845,7 +12165,7 @@
 		(instances
 			(project "RM_Guided_Dart_Base_HW"
 				(path "/6ed09268-0e95-41b2-b676-0d7bbc40f5ee/9f8fbbad-a549-4b7c-8f2a-58948dad2545"
-					(reference "#PWR072")
+					(reference "#PWR070")
 					(unit 1)
 				)
 			)
@@ -12862,7 +12182,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7acecf13-535c-498e-83dc-a23ffa88bd7e")
-		(property "Reference" "C29"
+		(property "Reference" "C31"
 			(at 262.89 117.856 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12924,7 +12244,7 @@
 		(instances
 			(project "RM_Guided_Dart_Base_HW"
 				(path "/6ed09268-0e95-41b2-b676-0d7bbc40f5ee/9f8fbbad-a549-4b7c-8f2a-58948dad2545"
-					(reference "C29")
+					(reference "C31")
 					(unit 1)
 				)
 			)
@@ -12941,7 +12261,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7beae3e3-7042-4011-947d-90cc4a5e01d8")
-		(property "Reference" "#PWR074"
+		(property "Reference" "#PWR072"
 			(at 170.18 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -13001,7 +12321,7 @@
 		(instances
 			(project "RM_Guided_Dart_Base_HW"
 				(path "/6ed09268-0e95-41b2-b676-0d7bbc40f5ee/9f8fbbad-a549-4b7c-8f2a-58948dad2545"
-					(reference "#PWR074")
+					(reference "#PWR072")
 					(unit 1)
 				)
 			)
@@ -13018,7 +12338,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7c4c0bfe-0223-4762-9207-ef401955f064")
-		(property "Reference" "C11"
+		(property "Reference" "C13"
 			(at 98.806 99.314 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13080,7 +12400,7 @@
 		(instances
 			(project "RM_Guided_Dart_Base_HW"
 				(path "/6ed09268-0e95-41b2-b676-0d7bbc40f5ee/9f8fbbad-a549-4b7c-8f2a-58948dad2545"
-					(reference "C11")
+					(reference "C13")
 					(unit 1)
 				)
 			)
@@ -13097,7 +12417,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7e07814a-d453-48d2-9ae6-557c58e5f933")
-		(property "Reference" "R31"
+		(property "Reference" "R30"
 			(at 276.352 128.778 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13159,7 +12479,7 @@
 		(instances
 			(project "RM_Guided_Dart_Base_HW"
 				(path "/6ed09268-0e95-41b2-b676-0d7bbc40f5ee/9f8fbbad-a549-4b7c-8f2a-58948dad2545"
-					(reference "R31")
+					(reference "R30")
 					(unit 1)
 				)
 			)
@@ -13176,7 +12496,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "82026ebc-7fc9-4e25-9e92-89f850f873f0")
-		(property "Reference" "C22"
+		(property "Reference" "C24"
 			(at 202.946 78.994 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13238,7 +12558,7 @@
 		(instances
 			(project "RM_Guided_Dart_Base_HW"
 				(path "/6ed09268-0e95-41b2-b676-0d7bbc40f5ee/9f8fbbad-a549-4b7c-8f2a-58948dad2545"
-					(reference "C22")
+					(reference "C24")
 					(unit 1)
 				)
 			)
@@ -13334,7 +12654,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "85bc6006-54e2-40c2-a1e6-b64a7ccd41c3")
-		(property "Reference" "#PWR073"
+		(property "Reference" "#PWR071"
 			(at 153.67 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -13394,7 +12714,7 @@
 		(instances
 			(project "RM_Guided_Dart_Base_HW"
 				(path "/6ed09268-0e95-41b2-b676-0d7bbc40f5ee/9f8fbbad-a549-4b7c-8f2a-58948dad2545"
-					(reference "#PWR073")
+					(reference "#PWR071")
 					(unit 1)
 				)
 			)
@@ -13502,7 +12822,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8887b3bd-ef24-474a-891d-13f77f0d0b82")
-		(property "Reference" "C24"
+		(property "Reference" "C26"
 			(at 232.41 112.268 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13564,7 +12884,7 @@
 		(instances
 			(project "RM_Guided_Dart_Base_HW"
 				(path "/6ed09268-0e95-41b2-b676-0d7bbc40f5ee/9f8fbbad-a549-4b7c-8f2a-58948dad2545"
-					(reference "C24")
+					(reference "C26")
 					(unit 1)
 				)
 			)
@@ -13581,7 +12901,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "910d16e9-0bd8-40ef-b420-8c648ac5bd0c")
-		(property "Reference" "R25"
+		(property "Reference" "R24"
 			(at 191.77 124.714 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13643,7 +12963,7 @@
 		(instances
 			(project "RM_Guided_Dart_Base_HW"
 				(path "/6ed09268-0e95-41b2-b676-0d7bbc40f5ee/9f8fbbad-a549-4b7c-8f2a-58948dad2545"
-					(reference "R25")
+					(reference "R24")
 					(unit 1)
 				)
 			)
@@ -13660,7 +12980,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "935f8add-70f1-43b0-90a1-28eb15c50889")
-		(property "Reference" "R20"
+		(property "Reference" "R19"
 			(at 159.258 77.978 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13722,7 +13042,7 @@
 		(instances
 			(project "RM_Guided_Dart_Base_HW"
 				(path "/6ed09268-0e95-41b2-b676-0d7bbc40f5ee/9f8fbbad-a549-4b7c-8f2a-58948dad2545"
-					(reference "R20")
+					(reference "R19")
 					(unit 1)
 				)
 			)
@@ -13739,7 +13059,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "93d1d4fa-bdbf-42b6-80f2-fbfe1ee3b835")
-		(property "Reference" "#PWR067"
+		(property "Reference" "#PWR065"
 			(at 104.14 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -13799,7 +13119,7 @@
 		(instances
 			(project "RM_Guided_Dart_Base_HW"
 				(path "/6ed09268-0e95-41b2-b676-0d7bbc40f5ee/9f8fbbad-a549-4b7c-8f2a-58948dad2545"
-					(reference "#PWR067")
+					(reference "#PWR065")
 					(unit 1)
 				)
 			)
@@ -13816,7 +13136,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9435d31e-5416-4092-a42b-6023cf94b5ad")
-		(property "Reference" "R26"
+		(property "Reference" "R25"
 			(at 191.77 138.684 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13878,7 +13198,7 @@
 		(instances
 			(project "RM_Guided_Dart_Base_HW"
 				(path "/6ed09268-0e95-41b2-b676-0d7bbc40f5ee/9f8fbbad-a549-4b7c-8f2a-58948dad2545"
-					(reference "R26")
+					(reference "R25")
 					(unit 1)
 				)
 			)
@@ -13895,7 +13215,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "94a1fea0-4819-49ba-afd6-ae61d8163e99")
-		(property "Reference" "#PWR079"
+		(property "Reference" "#PWR077"
 			(at 204.47 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -13955,7 +13275,7 @@
 		(instances
 			(project "RM_Guided_Dart_Base_HW"
 				(path "/6ed09268-0e95-41b2-b676-0d7bbc40f5ee/9f8fbbad-a549-4b7c-8f2a-58948dad2545"
-					(reference "#PWR079")
+					(reference "#PWR077")
 					(unit 1)
 				)
 			)
@@ -13963,7 +13283,7 @@
 	)
 	(symbol
 		(lib_id "RM_Guided_Dart_Base_HW:Conn_01x02")
-		(at 85.09 132.08 0)
+		(at 101.6 129.54 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13973,8 +13293,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "95c47380-d822-42ad-8f5f-721395da8bb9")
-		(property "Reference" "J11"
-			(at 87.63 132.0799 0)
+		(property "Reference" "J10"
+			(at 104.14 129.5399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13985,7 +13305,7 @@
 			)
 		)
 		(property "Value" "Battery"
-			(at 87.63 134.6199 0)
+			(at 104.14 132.0799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13995,8 +13315,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "RM_Guided_Dart_Base_HW-Footprints:AMASS_XT30APW-M_1x02_P2.50mm_Horizontal"
-			(at 85.09 132.08 0)
+		(property "Footprint" "RM_Guided_Dart_Base_HW-Footprints:Connector_Servo_JR_2P_2.54mm_WirePad"
+			(at 101.6 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14007,7 +13327,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 85.09 132.08 0)
+			(at 101.6 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14018,7 +13338,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 85.09 132.08 0)
+			(at 101.6 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14037,7 +13357,7 @@
 		(instances
 			(project "RM_Guided_Dart_Base_HW"
 				(path "/6ed09268-0e95-41b2-b676-0d7bbc40f5ee/9f8fbbad-a549-4b7c-8f2a-58948dad2545"
-					(reference "J11")
+					(reference "J10")
 					(unit 1)
 				)
 			)
@@ -14054,7 +13374,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "998957d5-4ce8-42a9-aa9a-c42b2d3c8821")
-		(property "Reference" "R28"
+		(property "Reference" "R27"
 			(at 214.63 45.212 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14116,7 +13436,7 @@
 		(instances
 			(project "RM_Guided_Dart_Base_HW"
 				(path "/6ed09268-0e95-41b2-b676-0d7bbc40f5ee/9f8fbbad-a549-4b7c-8f2a-58948dad2545"
-					(reference "R28")
+					(reference "R27")
 					(unit 1)
 				)
 			)
@@ -14215,7 +13535,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9ec6d293-6767-4e45-bfc1-ef21a98e3adf")
-		(property "Reference" "C14"
+		(property "Reference" "C16"
 			(at 148.336 75.184 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14277,7 +13597,7 @@
 		(instances
 			(project "RM_Guided_Dart_Base_HW"
 				(path "/6ed09268-0e95-41b2-b676-0d7bbc40f5ee/9f8fbbad-a549-4b7c-8f2a-58948dad2545"
-					(reference "C14")
+					(reference "C16")
 					(unit 1)
 				)
 			)
@@ -14294,7 +13614,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9edb70f5-bded-46f4-8b1b-f97a47ce3249")
-		(property "Reference" "#PWR071"
+		(property "Reference" "#PWR069"
 			(at 124.46 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -14354,7 +13674,7 @@
 		(instances
 			(project "RM_Guided_Dart_Base_HW"
 				(path "/6ed09268-0e95-41b2-b676-0d7bbc40f5ee/9f8fbbad-a549-4b7c-8f2a-58948dad2545"
-					(reference "#PWR071")
+					(reference "#PWR069")
 					(unit 1)
 				)
 			)
@@ -14371,7 +13691,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9fa192ce-2c2e-4a4d-9c5d-cf8f25afe8cb")
-		(property "Reference" "#PWR082"
+		(property "Reference" "#PWR080"
 			(at 238.76 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -14431,7 +13751,7 @@
 		(instances
 			(project "RM_Guided_Dart_Base_HW"
 				(path "/6ed09268-0e95-41b2-b676-0d7bbc40f5ee/9f8fbbad-a549-4b7c-8f2a-58948dad2545"
-					(reference "#PWR082")
+					(reference "#PWR080")
 					(unit 1)
 				)
 			)
@@ -14448,7 +13768,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9fc86477-60df-4722-8f62-2c47e34b27e6")
-		(property "Reference" "R22"
+		(property "Reference" "R21"
 			(at 177.292 42.418 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14510,7 +13830,7 @@
 		(instances
 			(project "RM_Guided_Dart_Base_HW"
 				(path "/6ed09268-0e95-41b2-b676-0d7bbc40f5ee/9f8fbbad-a549-4b7c-8f2a-58948dad2545"
-					(reference "R22")
+					(reference "R21")
 					(unit 1)
 				)
 			)
@@ -14527,7 +13847,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9fd89351-4594-4196-a17f-9a522ac61f60")
-		(property "Reference" "C27"
+		(property "Reference" "C29"
 			(at 252.73 117.856 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14589,7 +13909,7 @@
 		(instances
 			(project "RM_Guided_Dart_Base_HW"
 				(path "/6ed09268-0e95-41b2-b676-0d7bbc40f5ee/9f8fbbad-a549-4b7c-8f2a-58948dad2545"
-					(reference "C27")
+					(reference "C29")
 					(unit 1)
 				)
 			)
@@ -14606,7 +13926,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a167d39d-c5d6-4c5b-9286-7278540f9ab7")
-		(property "Reference" "#PWR077"
+		(property "Reference" "#PWR075"
 			(at 187.96 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -14666,7 +13986,7 @@
 		(instances
 			(project "RM_Guided_Dart_Base_HW"
 				(path "/6ed09268-0e95-41b2-b676-0d7bbc40f5ee/9f8fbbad-a549-4b7c-8f2a-58948dad2545"
-					(reference "#PWR077")
+					(reference "#PWR075")
 					(unit 1)
 				)
 			)
@@ -14868,7 +14188,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "aecbc4a6-4b23-4642-b7e3-74a239bc76b2")
-		(property "Reference" "C20"
+		(property "Reference" "C22"
 			(at 186.436 79.248 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14930,7 +14250,7 @@
 		(instances
 			(project "RM_Guided_Dart_Base_HW"
 				(path "/6ed09268-0e95-41b2-b676-0d7bbc40f5ee/9f8fbbad-a549-4b7c-8f2a-58948dad2545"
-					(reference "C20")
+					(reference "C22")
 					(unit 1)
 				)
 			)
@@ -15039,7 +14359,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b6c7e6e8-2e12-47f7-952e-f480a089e235")
-		(property "Reference" "R30"
+		(property "Reference" "R29"
 			(at 234.442 62.484 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15101,7 +14421,7 @@
 		(instances
 			(project "RM_Guided_Dart_Base_HW"
 				(path "/6ed09268-0e95-41b2-b676-0d7bbc40f5ee/9f8fbbad-a549-4b7c-8f2a-58948dad2545"
-					(reference "R30")
+					(reference "R29")
 					(unit 1)
 				)
 			)
@@ -15118,7 +14438,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b7196eb2-b0d9-497a-a65e-3b91e5737f7b")
-		(property "Reference" "C23"
+		(property "Reference" "C25"
 			(at 233.934 143.51 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15180,7 +14500,7 @@
 		(instances
 			(project "RM_Guided_Dart_Base_HW"
 				(path "/6ed09268-0e95-41b2-b676-0d7bbc40f5ee/9f8fbbad-a549-4b7c-8f2a-58948dad2545"
-					(reference "C23")
+					(reference "C25")
 					(unit 1)
 				)
 			)
@@ -15197,7 +14517,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "baaaedf5-2cf3-4930-9b9d-b1a8bf1c7093")
-		(property "Reference" "R27"
+		(property "Reference" "R26"
 			(at 204.47 138.684 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15259,7 +14579,7 @@
 		(instances
 			(project "RM_Guided_Dart_Base_HW"
 				(path "/6ed09268-0e95-41b2-b676-0d7bbc40f5ee/9f8fbbad-a549-4b7c-8f2a-58948dad2545"
-					(reference "R27")
+					(reference "R26")
 					(unit 1)
 				)
 			)
@@ -15276,7 +14596,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bc6072a5-4f61-4df3-9039-cfa44cc08870")
-		(property "Reference" "C17"
+		(property "Reference" "C19"
 			(at 181.61 124.714 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15338,7 +14658,7 @@
 		(instances
 			(project "RM_Guided_Dart_Base_HW"
 				(path "/6ed09268-0e95-41b2-b676-0d7bbc40f5ee/9f8fbbad-a549-4b7c-8f2a-58948dad2545"
-					(reference "C17")
+					(reference "C19")
 					(unit 1)
 				)
 			)
@@ -15355,7 +14675,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bdae5a95-31f8-4145-81f4-e748a7987a3c")
-		(property "Reference" "C12"
+		(property "Reference" "C14"
 			(at 109.474 99.314 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15417,7 +14737,7 @@
 		(instances
 			(project "RM_Guided_Dart_Base_HW"
 				(path "/6ed09268-0e95-41b2-b676-0d7bbc40f5ee/9f8fbbad-a549-4b7c-8f2a-58948dad2545"
-					(reference "C12")
+					(reference "C14")
 					(unit 1)
 				)
 			)
@@ -15434,7 +14754,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c34b1e00-419b-4134-971a-604359b41b16")
-		(property "Reference" "R24"
+		(property "Reference" "R23"
 			(at 188.214 52.578 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15496,7 +14816,7 @@
 		(instances
 			(project "RM_Guided_Dart_Base_HW"
 				(path "/6ed09268-0e95-41b2-b676-0d7bbc40f5ee/9f8fbbad-a549-4b7c-8f2a-58948dad2545"
-					(reference "R24")
+					(reference "R23")
 					(unit 1)
 				)
 			)
@@ -15514,7 +14834,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c4dffcc9-8dcc-4b24-9d6a-2eefc7f2d824")
-		(property "Reference" "C25"
+		(property "Reference" "C27"
 			(at 241.3 135.89 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15576,7 +14896,7 @@
 		(instances
 			(project "RM_Guided_Dart_Base_HW"
 				(path "/6ed09268-0e95-41b2-b676-0d7bbc40f5ee/9f8fbbad-a549-4b7c-8f2a-58948dad2545"
-					(reference "C25")
+					(reference "C27")
 					(unit 1)
 				)
 			)
@@ -15593,7 +14913,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cc3df5a8-63af-43f8-af10-ef64f87fd7ac")
-		(property "Reference" "R14"
+		(property "Reference" "R12"
 			(at 85.09 97.536 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15655,7 +14975,7 @@
 		(instances
 			(project "RM_Guided_Dart_Base_HW"
 				(path "/6ed09268-0e95-41b2-b676-0d7bbc40f5ee/9f8fbbad-a549-4b7c-8f2a-58948dad2545"
-					(reference "R14")
+					(reference "R12")
 					(unit 1)
 				)
 			)
@@ -15673,7 +14993,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cf890cef-6f98-4a8b-aec5-2821deb343be")
-		(property "Reference" "C26"
+		(property "Reference" "C28"
 			(at 250.698 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15735,7 +15055,84 @@
 		(instances
 			(project "RM_Guided_Dart_Base_HW"
 				(path "/6ed09268-0e95-41b2-b676-0d7bbc40f5ee/9f8fbbad-a549-4b7c-8f2a-58948dad2545"
-					(reference "C26")
+					(reference "C28")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 96.52 132.08 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d396aff9-3cc4-494f-8b7e-23ecfaa49e5c")
+		(property "Reference" "#PWR064"
+			(at 90.17 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 91.44 132.08 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 96.52 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 96.52 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 96.52 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "51dddc2d-496e-4ab9-97ac-d7718d69bd1f")
+		)
+		(instances
+			(project "RM_Guided_Dart_Base_HW"
+				(path "/6ed09268-0e95-41b2-b676-0d7bbc40f5ee/9f8fbbad-a549-4b7c-8f2a-58948dad2545"
+					(reference "#PWR064")
 					(unit 1)
 				)
 			)
@@ -15752,7 +15149,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "dbcea635-cfe5-4aac-be8d-09fc731773ca")
-		(property "Reference" "#PWR069"
+		(property "Reference" "#PWR067"
 			(at 123.19 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -15812,7 +15209,7 @@
 		(instances
 			(project "RM_Guided_Dart_Base_HW"
 				(path "/6ed09268-0e95-41b2-b676-0d7bbc40f5ee/9f8fbbad-a549-4b7c-8f2a-58948dad2545"
-					(reference "#PWR069")
+					(reference "#PWR067")
 					(unit 1)
 				)
 			)
@@ -15829,7 +15226,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "dd869a4a-d6c5-488d-9ec5-98b2aa44de2d")
-		(property "Reference" "#PWR078"
+		(property "Reference" "#PWR076"
 			(at 204.47 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -15889,87 +15286,7 @@
 		(instances
 			(project "RM_Guided_Dart_Base_HW"
 				(path "/6ed09268-0e95-41b2-b676-0d7bbc40f5ee/9f8fbbad-a549-4b7c-8f2a-58948dad2545"
-					(reference "#PWR078")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "RM_Guided_Dart_Base_HW:C")
-		(at 289.56 142.24 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "df6ff514-d18a-423e-a205-2f18e19e9726")
-		(property "Reference" "C31"
-			(at 289.56 132.588 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100nF"
-			(at 289.56 134.366 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "RM_Guided_Dart_Base_HW-Footprints:C_0402_1005Metric"
-			(at 288.5948 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 289.56 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 289.56 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "519bf504-6c4e-4074-ba35-6a1b5fa3e964")
-		)
-		(pin "2"
-			(uuid "3e4eb395-c79c-4d70-a141-787444e6c9c0")
-		)
-		(instances
-			(project "RM_Guided_Dart_Base_HW"
-				(path "/6ed09268-0e95-41b2-b676-0d7bbc40f5ee/9f8fbbad-a549-4b7c-8f2a-58948dad2545"
-					(reference "C31")
+					(reference "#PWR076")
 					(unit 1)
 				)
 			)
@@ -15986,7 +15303,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "df735f99-7c75-4db7-89b9-bac9c55441df")
-		(property "Reference" "#PWR081"
+		(property "Reference" "#PWR079"
 			(at 214.63 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -16046,7 +15363,7 @@
 		(instances
 			(project "RM_Guided_Dart_Base_HW"
 				(path "/6ed09268-0e95-41b2-b676-0d7bbc40f5ee/9f8fbbad-a549-4b7c-8f2a-58948dad2545"
-					(reference "#PWR081")
+					(reference "#PWR079")
 					(unit 1)
 				)
 			)
@@ -16063,7 +15380,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e47bb8be-5c95-4cae-91f5-fba3eb63d3e3")
-		(property "Reference" "R32"
+		(property "Reference" "R31"
 			(at 276.352 141.478 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16125,7 +15442,7 @@
 		(instances
 			(project "RM_Guided_Dart_Base_HW"
 				(path "/6ed09268-0e95-41b2-b676-0d7bbc40f5ee/9f8fbbad-a549-4b7c-8f2a-58948dad2545"
-					(reference "R32")
+					(reference "R31")
 					(unit 1)
 				)
 			)
@@ -16142,7 +15459,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e72d52d3-88e1-4eb8-8677-1d3da901324e")
-		(property "Reference" "C18"
+		(property "Reference" "C20"
 			(at 186.436 60.198 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16204,7 +15521,7 @@
 		(instances
 			(project "RM_Guided_Dart_Base_HW"
 				(path "/6ed09268-0e95-41b2-b676-0d7bbc40f5ee/9f8fbbad-a549-4b7c-8f2a-58948dad2545"
-					(reference "C18")
+					(reference "C20")
 					(unit 1)
 				)
 			)
@@ -16221,7 +15538,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e7d7d547-be87-4c16-8a74-6c17f25c2c71")
-		(property "Reference" "R44"
+		(property "Reference" "R14"
 			(at 118.364 99.568 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16283,7 +15600,7 @@
 		(instances
 			(project "RM_Guided_Dart_Base_HW"
 				(path "/6ed09268-0e95-41b2-b676-0d7bbc40f5ee/9f8fbbad-a549-4b7c-8f2a-58948dad2545"
-					(reference "R44")
+					(reference "R14")
 					(unit 1)
 				)
 			)
@@ -16301,7 +15618,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "efb8917d-4515-46c5-8f61-a556add94617")
-		(property "Reference" "J10"
+		(property "Reference" "J9"
 			(at 35.56 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16402,7 +15719,7 @@
 		(instances
 			(project "RM_Guided_Dart_Base_HW"
 				(path "/6ed09268-0e95-41b2-b676-0d7bbc40f5ee/9f8fbbad-a549-4b7c-8f2a-58948dad2545"
-					(reference "J10")
+					(reference "J9")
 					(unit 1)
 				)
 			)
@@ -16419,7 +15736,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f0a8c917-1ac0-4b1a-ac09-dd7165cfd34d")
-		(property "Reference" "R15"
+		(property "Reference" "R13"
 			(at 84.963 109.093 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16481,7 +15798,7 @@
 		(instances
 			(project "RM_Guided_Dart_Base_HW"
 				(path "/6ed09268-0e95-41b2-b676-0d7bbc40f5ee/9f8fbbad-a549-4b7c-8f2a-58948dad2545"
-					(reference "R15")
+					(reference "R13")
 					(unit 1)
 				)
 			)
@@ -16498,7 +15815,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f304b3f5-e6fc-4f99-8a82-ab14ec42b34a")
-		(property "Reference" "R19"
+		(property "Reference" "R18"
 			(at 155.448 61.468 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16560,86 +15877,7 @@
 		(instances
 			(project "RM_Guided_Dart_Base_HW"
 				(path "/6ed09268-0e95-41b2-b676-0d7bbc40f5ee/9f8fbbad-a549-4b7c-8f2a-58948dad2545"
-					(reference "R19")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "RM_Guided_Dart_Base_HW:D_Zener")
-		(at 297.18 142.24 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f4afb42c-8d52-4f6c-8197-ddbe13aa08b2")
-		(property "Reference" "D8"
-			(at 297.18 132.588 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "BV03C"
-			(at 297.18 134.366 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "RM_Guided_Dart_Base_HW-Footprints:D_SOD-323"
-			(at 297.18 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 297.18 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 297.18 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9736311b-1cd3-4e4a-af87-a22ef883385f")
-		)
-		(pin "2"
-			(uuid "6737611a-31a7-4484-92c5-8afeafcdff5e")
-		)
-		(instances
-			(project "RM_Guided_Dart_Base_HW"
-				(path "/6ed09268-0e95-41b2-b676-0d7bbc40f5ee/9f8fbbad-a549-4b7c-8f2a-58948dad2545"
-					(reference "D8")
+					(reference "R18")
 					(unit 1)
 				)
 			)
@@ -16656,7 +15894,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fa9adaa6-88d6-48b8-8825-608c0195b37a")
-		(property "Reference" "C21"
+		(property "Reference" "C23"
 			(at 202.946 68.834 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16718,7 +15956,7 @@
 		(instances
 			(project "RM_Guided_Dart_Base_HW"
 				(path "/6ed09268-0e95-41b2-b676-0d7bbc40f5ee/9f8fbbad-a549-4b7c-8f2a-58948dad2545"
-					(reference "C21")
+					(reference "C23")
 					(unit 1)
 				)
 			)
